@@ -1,6 +1,6 @@
 # 直流发电机 · 3D 交互课件
 
-张专注物理制作的初中物理课堂演示课件，免费使用，无需注册或登录。
+张专注物理制作的初中物理课堂演示课件，无需注册或登录。
 
 **[打开在线课件](https://zhangjinapr.github.io/dc-generator-3d-lesson/)**
 
@@ -12,11 +12,11 @@
 
 ## 支持作者
 
-**如果这份课件帮助到了你，欢迎打赏。**
+**欢迎打赏**
 
 <img src="assets/wechat-donate.png" alt="张专注物理微信打赏二维码" width="240">
 
-课件免费使用，打赏完全自愿。
+
 
 ## 课堂演示
 
@@ -51,6 +51,6 @@ node verify.cjs
 
 ## 开源与依赖
 
-课件源码采用 MIT 许可。Three.js 的版权说明见 `vendor/THIRD_PARTY_LICENSES.txt`。二维码为张专注物理联系方式与自愿打赏入口，请勿冒用。
+课件源码采用 MIT 许可。Three.js 的版权说明见 `vendor/THIRD_PARTY_LICENSES.txt`。二维码为张专注物理联系方式与打赏入口，请勿冒用。
 
 原理参考：[OpenStax Electric Generators](https://openstax.org/books/college-physics/pages/23-5-electric-generators)。
